@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "startup": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -ExecutionPolicy Bypass -File scripts/morning-brief.ps1"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Write(journal/*.md)",
+      "Write(memory_staging.md)",
+      "Write(memory.md)",
+      "Write(goals.md)",
+      "Write(habits.md)",
+      "Write(affirmations.md)",
+      "Write(loops.md)",
+      "Write(profile.md)",
+      "Write(weekly-review/output/*.md)",
+      "Bash(powershell -ExecutionPolicy Bypass -File scripts/save-memory.ps1)",
+      "Bash(powershell -ExecutionPolicy Bypass -File scripts/weekly-review.ps1)"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# Claude Code settings (keep structure, ignore local overrides)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal journal entries (optional — remove this line if you want to commit your journal)
+journal/
+!journal/.gitkeep
+
+# Ephemeral session staging file
+memory_staging.md
+
+# Generated weekly review output (personal data)
+weekly-review/output/
+
+# Windows
+desktop.ini
