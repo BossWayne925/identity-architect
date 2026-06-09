@@ -60,32 +60,42 @@ git clone https://github.com/BossWayne925/identity-architect.git
 cd identity-architect
 ```
 
-**2. Open with Claude Code**
+**2. Fill out `profile.md`**
+
+Open `profile.md` in any text editor and answer the questions honestly. This is a one-time setup — 12 sections covering your identity, values, goals, habits, mindset, and how you want to be coached.
+
+The coach reads this file as permanent deep context. The more honest your answers, the sharper the coaching.
+
+> Answer directly below each question. Your first honest answer is the right one. Skip any question that doesn't apply.
+
+You don't have to complete it all at once — even partial answers improve the coaching immediately.
+
+**3. Open with Claude Code**
 ```
 claude .
 ```
 
-The startup hook fires automatically. If this is your first session, the coach will run the intake.
+The startup hook fires automatically. If `goals.md` has no goal defined yet, the coach runs the intake session instead of the morning greeting.
 
-**3. First session**
-The coach will guide you through defining your identity, long-term goal, habits, and affirmations. Answer honestly. This data personalizes every future session.
+**4. First session (intake)**
+The coach guides you through defining your identity target, long-term goal, habits to build, habits to break, and generates your affirmations from your own words.
 
-After intake, run:
+After the intake session, run:
 ```
 powershell -ExecutionPolicy Bypass -File scripts/save-memory.ps1
 ```
 
-**4. Every session after**
-Open the folder with `claude .` — the coach greets you with your context and takes it from there.
-At the end of each session, run the save script to update your memory file.
+**5. Every session after**
+Open the folder with `claude .` — the coach greets you with your affirmations, last session context, and active habits. At session end, run the save script to update your memory file.
 
 ---
 
 ## Setup (Claude Project — no Claude Code)
 
-1. Upload this entire folder to a [Claude Project](https://claude.ai)
-2. Start a conversation and type: **"Coach, I am ready to define an identity."**
-3. The intake session begins
+1. Fill out `profile.md` in a text editor before uploading
+2. Upload this entire folder to a [Claude Project](https://claude.ai)
+3. Start a conversation and type: **"Coach, I am ready to define an identity."**
+4. The intake session begins
 
 Note: The startup hook and save script won't run automatically in Claude Project. You'll need to manually reference `memory.md` at the start of each session and update it yourself.
 
